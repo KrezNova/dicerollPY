@@ -15,7 +15,6 @@ for page in range(1, 6):  # first 5 pages
         text = q.find("span", class_="text").text
         author = q.find("small", class_="author").text
         all_quotes.append({"quote": text, "author": author})
-
 with open("quotes.csv", "w", newline='', encoding='utf-8') as f:
     writer = csv.DictWriter(f, fieldnames=["quote", "author"])
     writer.writeheader()
